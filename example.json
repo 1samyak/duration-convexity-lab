@@ -1,0 +1,23 @@
+{
+  "cashflows": [
+    {
+      "years": 1,
+      "amount": 5
+    },
+    {
+      "years": 2,
+      "amount": 5
+    },
+    {
+      "years": 3,
+      "amount": 105
+    }
+  ],
+  "continuous_yield": 0.05,
+  "bump_bp": 1,
+  "scenario_bp": [
+    -50,
+    50,
+    200
+  ]
+}
